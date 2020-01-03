@@ -13,7 +13,7 @@ https://demo.wassuphq.com
 
 ## Environment variables
 
-<img width="853" alt="Environment variables" src="https://user-images.githubusercontent.com/876195/71726274-9763f200-2e5c-11ea-8454-e2eee4d66990.png">
+<img width="868" alt="Environment variables" src="https://user-images.githubusercontent.com/876195/71744325-e32e8f80-2e8c-11ea-90fd-a05def004b40.png">
 
 ## Heroku Scheduler add-on commands
 
